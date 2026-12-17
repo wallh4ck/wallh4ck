@@ -4,6 +4,7 @@
   <a href="https://t.me/aimskype"><img src="https://img.shields.io/badge/Telegram-@aimskype-0d1117?style=for-the-badge&logo=telegram&logoColor=79c0ff&labelColor=161b22" alt="Telegram" /></a>
   <a href="https://github.com/wallh4ck"><img src="https://img.shields.io/badge/GitHub-wallh4ck-0d1117?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=161b22" alt="GitHub" /></a>
   <img src="https://img.shields.io/badge/ASTRO-R%26D-0d1117?style=for-the-badge&labelColor=161b22&color=0a2540" alt="ASTRO RnD" />
+  <a href="https://wallh4ck.github.io/"><img src="https://img.shields.io/badge/Sileo-ASTRO_RnD-0d1117?style=for-the-badge&logo=apple&logoColor=79c0ff&labelColor=161b22&color=0a2540" alt="ASTRO RnD on Sileo" /></a>
 </div>
 
 <br />
@@ -42,7 +43,7 @@ I build native tools for jailbroken iOS with a focus on **clean interfaces**, **
 <table>
   <tr>
     <td>
-      <h3><a href="https://github.com/wallh4ck/Pulse">Pulse</a> <sub>v1.1.0</sub></h3>
+      <h3><a href="https://github.com/wallh4ck/Pulse">Pulse</a> <sub>v1.1.1</sub></h3>
       <p><strong>A minimalist system-metrics HUD hosted directly inside SpringBoard.</strong></p>
       <p>
         Nine live metrics, GPU-composited 30-second graphs, a UI-less CLI mode,
@@ -53,6 +54,20 @@ I build native tools for jailbroken iOS with a focus on **clean interfaces**, **
         <code>Objective-C</code> · <code>Logos</code> · <code>Theos</code> · <code>arm64</code>
       </p>
       <a href="https://github.com/wallh4ck/Pulse"><strong>Explore the project →</strong></a>
+    </td>
+  </tr>
+</table>
+
+## ASTRO RnD on Sileo
+
+<table>
+  <tr>
+    <td>
+      <h3><a href="https://wallh4ck.github.io/">The official ASTRO RnD repository</a></h3>
+      <p>Install Pulse directly from Sileo with a native package depiction, screenshots, release links, and verified checksums.</p>
+      <p><a href="sileo://source/https://wallh4ck.github.io/"><strong>Add to Sileo →</strong></a></p>
+      <p>Or add the source manually:</p>
+      <p><code>https://wallh4ck.github.io/</code></p>
     </td>
   </tr>
 </table>
